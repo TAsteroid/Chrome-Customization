@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "version": "1.0.0",
+  "name": "Rainbow Catgirl Minimal (Gemini)",
+  "description": "简约暗夜藏青护眼风彩虹猫猫 Chrome 主题（右下角角色留白 + 柔和薰衣草紫图标点缀）",
+  "theme": {
+    "images": {
+      "theme_ntp_background": "images/theme_ntp_background.png"
+    },
+    "colors": {
+      "frame": [15, 21, 37],
+      "frame_inactive": [11, 16, 29],
+      "frame_incognito": [22, 18, 40],
+      "frame_incognito_inactive": [16, 13, 30],
+      "toolbar": [25, 32, 54],
+      "tab_text": [240, 243, 255],
+      "tab_background_text": [158, 168, 204],
+      "tab_background_text_inactive": [112, 122, 158],
+      "bookmark_text": [206, 214, 240],
+      "omnibox_background": [18, 24, 42],
+      "omnibox_text": [236, 240, 255],
+      "toolbar_button_icon": [186, 180, 242],
+      "button_background": [34, 42, 70],
+      "ntp_background": [15, 21, 37],
+      "ntp_text": [232, 236, 252],
+      "ntp_link": [186, 174, 248],
+      "ntp_header": [25, 32, 54]
+    },
+    "properties": {
+      "ntp_background_alignment": "right bottom",
+      "ntp_background_repeat": "no-repeat",
+      "ntp_logo_alternate": 1
+    }
+  }
+}

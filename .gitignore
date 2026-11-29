@@ -1,0 +1,11 @@
+# Chrome auto-generated theme cache
+**/Cached Theme.pak
+*.pak
+
+# Local raw source assets
+raw/
+
+# OS / Editor files
+Thumbs.db
+desktop.ini
+.DS_Store
