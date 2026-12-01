@@ -1,0 +1,3 @@
+{
+  "install": "{ sed -i '/case \\$- in/,/esac/d' ~/.bashrc 2>/dev/null || true; } && { dpkg -s imagemagick optipng pngquant icoutils >/dev/null 2>&1 || { sudo DEBIAN_FRONTEND=noninteractive apt-get update -qq && sudo DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends imagemagick optipng pngquant icoutils; }; } && { python3 -c 'import PIL, numpy' >/dev/null 2>&1 || pip install --no-input --quiet pillow numpy; }"
+}
