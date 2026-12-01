@@ -1,0 +1,88 @@
+name: Release Customization Packs
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag (e.g. v1.0.0)"
+        required: true
+        default: "v1.0.0"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Resolve release tag
+        id: meta
+        env:
+          INPUT_TAG: ${{ inputs.tag }}
+        run: |
+          if [ "${GITHUB_REF_TYPE}" = "tag" ]; then
+            TAG="${GITHUB_REF_NAME}"
+          else
+            TAG="${INPUT_TAG}"
+          fi
+          echo "tag=${TAG}" >> "$GITHUB_OUTPUT"
+
+      - name: Build Chrome and Steam customization zip packs
+        run: bash scripts/package-release.sh "${{ steps.meta.outputs.tag }}" dist
+
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ steps.meta.outputs.tag }}
+        run: |
+          CHROME_ZIP="dist/Chrome-Rainbow-Catgirl-Pack-${TAG}.zip"
+          STEAM_ZIP="dist/Steam-Rainbow-Catgirl-Pack-${TAG}.zip"
+
+          cat > dist/RELEASE_NOTES.md <<'EOF'
+          ## 下载内容
+
+          本次发布拆分为两个独立资源包，按需下载解压即可使用：
+
+          ### 1. Chrome 美化包 (`Chrome-Rainbow-Catgirl-Pack-__TAG__.zip`)
+          - **`chrome-theme-rainbow-catgirl/`**：Google Chrome 简约暗夜藏青主题（Manifest V3，负责顶栏、标签页、地址栏与书签栏护眼配色）
+          - **`chrome-newtab-rainbow-catgirl/`**：配套新标签页扩展（Manifest V3，将默认 `Google` 标志升级为 **Gemini 六元素小猫 `Ar / C / H / Ne / Kr / O₂` 游乐场艺术徽标**，含搜索栏、本地自定义快捷方式与点击图鉴条）
+          - **`icons/`**：两套彩虹猫猫应用图标（Chibi 二头身猫娘版 & Q 版小猫咪版，含 `512×512` PNG 与 6 档分辨率 Windows `.ico`）
+          - **`INSTALL_CHROME.txt`**：简明安装与图标替换说明
+
+          > **快速安装**：解压到固定目录 → 打开 `chrome://extensions/` → 开启右上角**开发者模式** → 点击**加载未打包的扩展程序**，依次加载 `chrome-theme-rainbow-catgirl` 与 `chrome-newtab-rainbow-catgirl` 两个文件夹。
+
+          ---
+
+          ### 2. Steam 美化包 (`Steam-Rainbow-Catgirl-Pack-__TAG__.zip`)
+          - **`steam-theme/`**：Steam 非 Steam 游戏自定义图四件套
+            - `1_cover_600x900.png`（竖版封面 `600×900`）
+            - `2_hero_3840x1240.png`（详情页超宽背景 `3840×1240`）
+            - `3_logo.png`（透明底徽标 `1280×491`）
+            - `4_wide_cover_920x430.png`（宽幅封面 `920×430`）
+          - **`icons/`**：两套快捷方式图标（`512×512` PNG 与 Windows `.ico`）
+          - **`INSTALL_STEAM.txt`**：四件套替换步骤与 Steam 全屏启动 Chrome 参数（`--start-fullscreen` / `--user-data-dir`）指南
+          EOF
+          sed -i "s/__TAG__/${TAG}/g" dist/RELEASE_NOTES.md
+
+          if gh release view "${TAG}" >/dev/null 2>&1; then
+            gh release upload "${TAG}" \
+              "${CHROME_ZIP}#Chrome 美化包 (主题 + 六元素小猫新标签页 + 图标)" \
+              "${STEAM_ZIP}#Steam 美化包 (自定义四件套 + 图标)" \
+              --clobber
+            gh release edit "${TAG}" \
+              --title "${TAG} — Chrome & Steam 彩虹猫猫美化包（含 Gemini 六元素小猫新标签页）" \
+              --notes-file dist/RELEASE_NOTES.md
+          else
+            gh release create "${TAG}" \
+              --target "${GITHUB_SHA}" \
+              --title "${TAG} — Chrome & Steam 彩虹猫猫美化包（含 Gemini 六元素小猫新标签页）" \
+              --notes-file dist/RELEASE_NOTES.md \
+              "${CHROME_ZIP}#Chrome 美化包 (主题 + 六元素小猫新标签页 + 图标)" \
+              "${STEAM_ZIP}#Steam 美化包 (自定义四件套 + 图标)"
+          fi

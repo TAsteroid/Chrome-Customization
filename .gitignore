@@ -2,8 +2,9 @@
 **/Cached Theme.pak
 *.pak
 
-# Local raw source assets
+# Local raw source assets & build outputs
 raw/
+dist/
 
 # OS / Editor files
 Thumbs.db
