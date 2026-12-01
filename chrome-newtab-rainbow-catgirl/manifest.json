@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "version": "1.0.0",
+  "name": "Rainbow Catgirl New Tab (Gemini Kittens Logo)",
+  "description": "搭配 Rainbow Catgirl 暗夜主题的新标签页扩展：将 Google 标志升级为 Gemini 六元素小猫（Ar/C/H/Ne/Kr/O₂）游乐场艺术徽标",
+  "icons": {
+    "128": "images/icon128.png"
+  },
+  "permissions": [
+    "storage"
+  ],
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  }
+}
