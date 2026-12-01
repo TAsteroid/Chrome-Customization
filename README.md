@@ -3,6 +3,7 @@
 一套以 **Gemini 彩虹猫猫** 为主题的 Google Chrome 简约美化资源包，包含：
 
 - **Google Chrome 简约暗夜主题**（护眼低疲劳藏青配色 + 右下角留白壁纸）
+- **配套新标签页扩展**（将单调的默认 `Google` 标志升级为 **Gemini 六元素小猫游乐场艺术徽标**，支持搜索与自定义快捷方式）
 - **Steam 库自定义图四件套**（竖版封面、超宽背景、透明底徽标、宽幅封面）及全屏启动配置指南
 - **两套应用图标**（Chibi 二头身人形猫娘版 & 小猫咪版，提供 `512×512` 透明 PNG 与 Windows 多分辨率 `.ico`）
 
@@ -12,10 +13,19 @@
 
 ```text
 .
-├── chrome-theme-rainbow-catgirl/   # Chrome 简约暗夜主题（Manifest V3）
+├── chrome-theme-rainbow-catgirl/   # Chrome 简约暗夜主题（Manifest V3，负责顶栏/标签页/地址栏配色）
 │   ├── manifest.json
 │   └── images/
 │       └── theme_ntp_background.png
+├── chrome-newtab-rainbow-catgirl/  # 配套新标签页扩展（Manifest V3，Gemini 六元素小猫 Google 艺术徽标）
+│   ├── manifest.json
+│   ├── newtab.html
+│   ├── newtab.css
+│   ├── newtab.js
+│   └── images/
+│       ├── google_kittens_logo.png
+│       ├── theme_ntp_background.png
+│       └── icon128.png
 ├── icons/                          # 卷成一团的彩虹猫猫应用图标
 │   ├── chibi/                      # Chibi 二头身人形猫娘版
 │   │   ├── chrome_chibi_icon.png
@@ -33,14 +43,30 @@
 
 ---
 
-## 1. Google Chrome 简约暗夜主题
+## 1. Google Chrome 简约暗夜主题 & 六元素小猫新标签页
 
-![Chrome 彩虹猫猫简约主题效果预览](previews/chrome_theme_mockup.png)
+![Chrome 新标签页 Gemini 六元素小猫 Google 游乐场徽标效果预览](previews/chrome_newtab_kittens_mockup.png)
 
 ### 设计特点
 - **顶栏与工具栏零花纹**：采用低疲劳暗夜藏青色阶与柔和薰衣草紫图标点缀，长时间浏览不刺眼。
 - **右下角无缝留白壁纸**：壁纸上边缘与左边缘已羽化并严格对齐底色 `#0F1525`（`right bottom` 锚定），在不同分辨率或超宽屏窗口下均不会出现割裂边界，也不会遮挡中间的搜索栏与快捷方式。
-- **极简白色 Google 徽标**：启用 `ntp_logo_alternate: 1`，新标签页自动显示清爽纯白 Logo。
+- **Gemini 六元素小猫 Google 游乐场徽标**：配套新标签页扩展将原本单调的纯白 `Google` 标志升级为艺术插画——6 只代表新 Gemini 元素模型的小猫正好把 `G o o g l e` 六个字母当成游乐场玩耍，点击徽标还可切换底部元素图鉴徽章：
+
+| 字母 | 对应模型小猫 | 互动设计 |
+| :--- | :--- | :--- |
+| **`G`** | **Gemini Argon (`Ar`)** | 淡紫白小猫蜷缩在 `G` 的弯弧里呼呼大睡（`Zzz`） |
+| **`o`** | **Gemini Carbon (`C`)** | 炭黑小猫从第一个 `o` 的圆洞里探头眨眼卖萌 |
+| **`o`** | **Gemini Hydrogen (`H`)** | 冰蓝雪白小猫坐在第二个 `o` 顶上举爪欢呼，周围漂浮水泡 |
+| **`g`** | **Gemini Neon (`Ne`)** | 赛博霓虹紫小猫挂在 `g` 的下环上荡秋千，尾巴带霓虹光轨 |
+| **`l`** | **Gemini Krypton (`Kr`)** | 银薄荷色小猫戴小圆眼镜抱着 `l` 滑杆，身旁悬浮翠绿晶体 |
+| **`e`** | **Gemini Oxygen (`O` / `O₂`)** | 粉白小猫趴在 `e` 顶上伸爪轻拍旁边的透明蓝 `O₂` 泡泡 |
+
+<details>
+<summary>查看纯主题版（不含新标签页扩展时的极简纯白 Google 徽标效果）</summary>
+
+![Chrome 彩虹猫猫简约主题效果预览](previews/chrome_theme_mockup.png)
+
+</details>
 
 ### 核心配色
 
@@ -54,11 +80,12 @@
 ### 安装方法（无需打包）
 1. 在 Chrome 地址栏打开 `chrome://extensions/`。
 2. 开启右上角的 **开发者模式** 开关。
-3. 点击左上角 **加载未打包的扩展程序**，选择本仓库中的 `chrome-theme-rainbow-catgirl` 文件夹即可立即生效。
-4. 如需恢复默认，在 `chrome://settings/appearance` 中点击 **重置为默认设置**。
+3. 点击左上角 **加载未打包的扩展程序**，先选择 `chrome-theme-rainbow-catgirl` 文件夹（应用暗夜顶栏与标签页配色）。
+4. 再次点击 **加载未打包的扩展程序**，选择 `chrome-newtab-rainbow-catgirl` 文件夹（启用 **Gemini 六元素小猫 Google 艺术徽标** 新标签页，支持 Google 搜索与自定义快捷方式）。
+5. 如需恢复默认，可在 `chrome://extensions/` 中停用/移除新标签页扩展，并在 `chrome://settings/appearance` 中点击 **重置为默认设置**。
 
 > [!NOTE]
-> 如果你为 Steam 单独配置了 `--user-data-dir` 独立配置目录，请在从 Steam 启动的 Chrome 窗口中同样加载一次该主题文件夹。
+> 由于 Chrome 原生主题（`theme`）机制不允许替换内置新标签页的 `Google` 徽标，因此采用「主题 + 轻量新标签页扩展」双件套组合实现完整视觉效果。如果你为 Steam 单独配置了 `--user-data-dir` 独立配置目录，请在从 Steam 启动的 Chrome 窗口中同样加载这两个文件夹。
 
 ---
 
