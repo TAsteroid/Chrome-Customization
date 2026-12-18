@@ -12,6 +12,7 @@ mkdir -p "$WORK_DIR/chrome-pack" "$WORK_DIR/steam-pack" "$REPO_ROOT/$OUT_DIR"
 # --- 1. Chrome Customization Pack ---
 cp -r "$REPO_ROOT/chrome-theme-rainbow-catgirl" "$WORK_DIR/chrome-pack/"
 cp -r "$REPO_ROOT/chrome-newtab-rainbow-catgirl" "$WORK_DIR/chrome-pack/"
+cp -r "$REPO_ROOT/mobile-theme" "$WORK_DIR/chrome-pack/"
 cp -r "$REPO_ROOT/icons" "$WORK_DIR/chrome-pack/"
 
 cat > "$WORK_DIR/chrome-pack/INSTALL_CHROME.txt" <<EOF
@@ -19,17 +20,22 @@ Chrome Rainbow Catgirl 美化包 (${VERSION}) 安装说明
 ==================================================
 
 包含内容：
-1. chrome-theme-rainbow-catgirl/   Chrome 简约暗夜主题（顶栏/标签页/地址栏配色）
-2. chrome-newtab-rainbow-catgirl/  配套新标签页扩展（Gemini 六元素小猫 Google 游乐场徽标）
-3. icons/                          两套应用图标（Chibi 二头身猫娘版 & Q版小猫咪版，含 PNG 与 Windows .ico）
+1. chrome-theme-rainbow-catgirl/   桌面端 Chrome 简约暗夜主题（顶栏/标签页/地址栏配色）
+2. chrome-newtab-rainbow-catgirl/  桌面端配套新标签页扩展（Gemini 六元素小猫 Google 游乐场徽标）
+3. mobile-theme/                   手机端 Chrome 新标签页竖屏壁纸（六元素小猫全家福版 & 极简纯猫娘版，各含 9:20 与 9:16）
+4. icons/                          两套应用图标（Chibi 二头身猫娘版 & Q版小猫咪版，含 PNG 与 Windows .ico）
 
-安装步骤（无需打包）：
+桌面端安装步骤（无需打包）：
 1. 将本压缩包解压到一个固定目录（不要解压后删除，否则 Chrome 加载的未打包扩展会失效）。
 2. 在 Chrome 地址栏打开：chrome://extensions/
 3. 开启右上角的「开发者模式」开关。
 4. 点击左上角「加载未打包的扩展程序」，先选择 chrome-theme-rainbow-catgirl 文件夹。
 5. 再次点击「加载未打包的扩展程序」，选择 chrome-newtab-rainbow-catgirl 文件夹。
 6. 打开一个新标签页即可看到完整暗夜星空主题 + 六元素小猫 Google 游乐场徽标（点击徽标可切换元素图鉴条）。
+
+手机端 Chrome 使用方法：
+1. 将 mobile-theme/ 中喜欢的版本传到手机相册（全面屏手机推荐 9x20，标准 16:9 选 9x16）。
+2. 在手机 Chrome 新标签页点击「自定义 Chrome / 更改背景 -> 从设备上传」即可生效（建议同步开启深色模式，并可关闭底部 Discover 卡片获得最清爽的极简效果）。
 
 更换 Windows 桌面/任务栏 Chrome 图标：
 - 右键 Chrome 快捷方式 -> 属性 -> 快捷方式 -> 更改图标 -> 选择 icons/chibi 或 icons/cat 下的 .ico 文件。

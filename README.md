@@ -6,6 +6,7 @@ A minimalist **Gemini Rainbow Catgirl** customization pack for Google Chrome and
 
 - **Minimalist Dark Chrome Theme** (eye-friendly midnight navy palette + seamless bottom-right catgirl wallpaper)
 - **Companion New Tab Extension** (upgrades the default `Google` wordmark into a **Gemini 6-Element Kittens Playground** artistic logo, complete with Google search and customizable shortcuts)
+- **Mobile Chrome New Tab Wallpapers** (vertical `9:20` & `9:16` editions in both **6-Kittens Family** and **Minimalist Solo** styles, calibrated to `#0F1525`)
 - **Steam Library Custom Artwork Set (4-Piece)** (vertical cover, ultrawide hero background, transparent logo, wide capsule) plus a fullscreen launch guide
 - **Two App Icon Sets** (Chibi Catgirl & Fluffy Kitten, each in `512×512` transparent PNG and multi-resolution Windows `.ico`)
 
@@ -31,6 +32,11 @@ A minimalist **Gemini Rainbow Catgirl** customization pack for Google Chrome and
 │       ├── google_kittens_logo.png
 │       ├── theme_ntp_background.png
 │       └── icon128.png
+├── mobile-theme/                   # Mobile Chrome vertical New Tab wallpapers (#0F1525 calibrated)
+│   ├── chrome_mobile_ntp_kittens_9x20.png
+│   ├── chrome_mobile_ntp_kittens_9x16.png
+│   ├── chrome_mobile_ntp_solo_9x20.png
+│   └── chrome_mobile_ntp_solo_9x16.png
 ├── icons/                          # Curled-up Rainbow Catgirl app icons
 │   ├── chibi/                      # Chibi catgirl edition
 │   │   ├── chrome_chibi_icon.png
@@ -97,7 +103,30 @@ A minimalist **Gemini Rainbow Catgirl** customization pack for Google Chrome and
 
 ---
 
-## 2. Steam Library 4-Piece Custom Artwork & Fullscreen Launch Guide
+## 2. Mobile Chrome New Tab Wallpapers
+
+![Mobile Chrome New Tab wallpaper dual-edition preview](previews/chrome_mobile_ntp_mockup.png)
+
+Designed specifically for smartphone Chrome New Tab Pages, both styles strictly align their top starry sky to `#0F1525` (`rgb(15, 21, 37)`) and preserve ~60% clean upper negative space so mobile Chrome's `Google` logo, search bar, and shortcuts stay completely unobstructed:
+
+| Edition | File | Dimensions | Aspect Ratio | Recommended For |
+| :--- | :--- | :--- | :--- | :--- |
+| **6-Kittens Family (Recommended)** | [`mobile-theme/chrome_mobile_ntp_kittens_9x20.png`](mobile-theme/chrome_mobile_ntp_kittens_9x20.png) | `1080×2400` | `9:20` | Modern tall smartphones (Android 20:9 / iPhone 19.5:9) |
+| **6-Kittens Family** | [`mobile-theme/chrome_mobile_ntp_kittens_9x16.png`](mobile-theme/chrome_mobile_ntp_kittens_9x16.png) | `1080×1920` | `9:16` | Classic 16:9 vertical screens or compact crop |
+| **Minimalist Solo** | [`mobile-theme/chrome_mobile_ntp_solo_9x20.png`](mobile-theme/chrome_mobile_ntp_solo_9x20.png) | `1080×2400` | `9:20` | Modern tall smartphones matching the desktop solo vibe |
+| **Minimalist Solo** | [`mobile-theme/chrome_mobile_ntp_solo_9x16.png`](mobile-theme/chrome_mobile_ntp_solo_9x16.png) | `1080×1920` | `9:16` | Classic 16:9 vertical screens |
+
+### How to Apply on Mobile Chrome
+1. Save your preferred wallpaper from `mobile-theme/` (also bundled inside the Chrome Pack in [Releases](https://github.com/TAsteroid/Chrome-Customization/releases/latest)) to your phone's photo gallery.
+2. Open a New Tab in mobile Chrome → tap **Customize Chrome** (or **Change background**) → **Upload from device** and pick the wallpaper.
+3. For the cleanest look, enable **Dark theme** in Chrome settings and optionally turn off bottom Discover feed cards.
+
+> [!NOTE]
+> Official mobile Chrome (Android / iOS) does not support Chrome extensions (`chrome_url_overrides.newtab`), so the built-in `Google` wordmark cannot be replaced directly. The **6-Kittens Family** edition brings all six Gemini element kittens (`Ar / C / H / Ne / Kr / O₂`) right into the bottom of the wallpaper alongside Rainbow Catgirl so they work cleanly on every phone without alignment issues.
+
+---
+
+## 3. Steam Library 4-Piece Custom Artwork & Fullscreen Launch Guide
 
 ### Detail Page Hero + Logo Composition
 
@@ -150,7 +179,7 @@ In your Steam Library, right-click **Google Chrome → Properties → General �
 
 ---
 
-## 3. App Icons (Curled-Up Rainbow Catgirl)
+## 4. App Icons (Curled-Up Rainbow Catgirl)
 
 Both icon sets include a `512×512` transparent PNG (for Steam and general shortcuts) and a multi-resolution Windows `.ico` (`256 / 128 / 64 / 48 / 32 / 16`).
 

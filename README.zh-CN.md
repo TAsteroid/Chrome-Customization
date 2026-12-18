@@ -6,6 +6,7 @@
 
 - **Google Chrome 简约暗夜主题**（护眼低疲劳藏青配色 + 右下角留白壁纸）
 - **配套新标签页扩展**（将单调的默认 `Google` 标志升级为 **Gemini 六元素小猫游乐场艺术徽标**，支持搜索与自定义快捷方式）
+- **手机端 Chrome 竖屏新标签页背景**（提供 **六元素小猫全家福版** & **极简纯猫娘版**，均含 `9:20` 全面屏与 `9:16` 竖屏，顶部对齐 `#0F1525`）
 - **Steam 库自定义图四件套**（竖版封面、超宽背景、透明底徽标、宽幅封面）及全屏启动配置指南
 - **两套应用图标**（Chibi 二头身人形猫娘版 & 小猫咪版，提供 `512×512` 透明 PNG 与 Windows 多分辨率 `.ico`）
 
@@ -31,6 +32,11 @@
 │       ├── google_kittens_logo.png
 │       ├── theme_ntp_background.png
 │       └── icon128.png
+├── mobile-theme/                   # 手机端 Chrome 竖屏新标签页壁纸（对齐 #0F1525）
+│   ├── chrome_mobile_ntp_kittens_9x20.png
+│   ├── chrome_mobile_ntp_kittens_9x16.png
+│   ├── chrome_mobile_ntp_solo_9x20.png
+│   └── chrome_mobile_ntp_solo_9x16.png
 ├── icons/                          # 卷成一团的彩虹猫猫应用图标
 │   ├── chibi/                      # Chibi 二头身人形猫娘版
 │   │   ├── chrome_chibi_icon.png
@@ -97,7 +103,30 @@
 
 ---
 
-## 2. Steam 库自定义图四件套 & 全屏启动指南
+## 2. 手机端 Chrome 竖屏新标签页背景
+
+![手机端 Chrome 新标签页双版本效果预览](previews/chrome_mobile_ntp_mockup.png)
+
+专为手机端 Chrome 新标签页设计的竖屏暗夜壁纸，两套风格均将顶部星空严格校准为 `#0F1525`（`rgb(15, 21, 37)`），上方保留约 60% 纯净留白，确保手机端 `Google` 徽标、搜索框与快捷方式清晰易读不被遮挡：
+
+| 版本 | 文件 | 尺寸 | 比例 | 适用场景 |
+| :--- | :--- | :--- | :--- | :--- |
+| **六元素小猫全家福版（推荐）** | [`mobile-theme/chrome_mobile_ntp_kittens_9x20.png`](mobile-theme/chrome_mobile_ntp_kittens_9x20.png) | `1080×2400` | `9:20` | 主流全面屏手机（Android 20:9 / iPhone 19.5:9） |
+| **六元素小猫全家福版** | [`mobile-theme/chrome_mobile_ntp_kittens_9x16.png`](mobile-theme/chrome_mobile_ntp_kittens_9x16.png) | `1080×1920` | `9:16` | 经典 16:9 竖屏或 Chrome 内置裁剪框 |
+| **极简纯猫娘版** | [`mobile-theme/chrome_mobile_ntp_solo_9x20.png`](mobile-theme/chrome_mobile_ntp_solo_9x20.png) | `1080×2400` | `9:20` | 主流全面屏手机，与桌面端同款素雅留白 |
+| **极简纯猫娘版** | [`mobile-theme/chrome_mobile_ntp_solo_9x16.png`](mobile-theme/chrome_mobile_ntp_solo_9x16.png) | `1080×1920` | `9:16` | 经典 16:9 竖屏 |
+
+### 手机端使用方法
+1. 将 `mobile-theme/` 中对应比例的壁纸（已随 [Releases](https://github.com/TAsteroid/Chrome-Customization/releases/latest) 的 Chrome 美化包一并打包）保存到手机相册。
+2. 在手机 Chrome 新标签页点击 **自定义 Chrome**（或 **更改背景**）→ **从设备上传** 并选中该壁纸。
+3. 推荐同时开启手机 Chrome **深色模式**，并可按需关闭底部 Discover 推荐卡片获得最清爽的极简视觉效果。
+
+> [!NOTE]
+> 官方手机版 Chrome（Android / iOS）不支持扩展程序（无法替换内置 `Google` 标志）。**六元素小猫全家福版** 将 `Ar / C / H / Ne / Kr / O₂` 六只小猫直接融进底部陪伴彩虹猫猫，不依赖不同机型的 `Google` 标像素对齐，任何手机上都能稳定呈现。
+
+---
+
+## 3. Steam 库自定义图四件套 & 全屏启动指南
 
 ### 详情页顶部「背景 + 徽标」叠加效果
 
@@ -150,7 +179,7 @@
 
 ---
 
-## 3. 应用图标（卷成一团的彩虹猫猫）
+## 4. 应用图标（卷成一团的彩虹猫猫）
 
 两套图标均包含 `512×512` 透明底 PNG（适用于 Steam / 通用快捷方式）以及内含 `256 / 128 / 64 / 48 / 32 / 16` 六档分辨率的 Windows `.ico`。
 
