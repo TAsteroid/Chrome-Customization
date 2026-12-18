@@ -50,12 +50,13 @@ jobs:
           本次发布拆分为两个独立资源包，按需下载解压即可使用：
 
           ### 1. Chrome 美化包 (`Chrome-Rainbow-Catgirl-Pack-__TAG__.zip`)
-          - **`chrome-theme-rainbow-catgirl/`**：Google Chrome 简约暗夜藏青主题（Manifest V3，负责顶栏、标签页、地址栏与书签栏护眼配色）
-          - **`chrome-newtab-rainbow-catgirl/`**：配套新标签页扩展（Manifest V3，将默认 `Google` 标志升级为 **Gemini 六元素小猫 `Ar / C / H / Ne / Kr / O₂` 游乐场艺术徽标**，含搜索栏、本地自定义快捷方式与点击图鉴条）
+          - **`chrome-theme-rainbow-catgirl/`**：桌面端 Google Chrome 简约暗夜藏青主题（Manifest V3，负责顶栏、标签页、地址栏与书签栏护眼配色）
+          - **`chrome-newtab-rainbow-catgirl/`**：桌面端配套新标签页扩展（Manifest V3，将默认 `Google` 标志升级为 **Gemini 六元素小猫 `Ar / C / H / Ne / Kr / O₂` 游乐场艺术徽标**，含搜索栏、本地自定义快捷方式与点击图鉴条）
+          - **`mobile-theme/`**：手机端 Chrome 新标签页竖屏壁纸（**六元素小猫全家福版** & **极简纯猫娘版**，各含 `9:20` 全面屏 `1080×2400` 与 `9:16` 竖屏 `1080×1920`）
           - **`icons/`**：两套彩虹猫猫应用图标（Chibi 二头身猫娘版 & Q 版小猫咪版，含 `512×512` PNG 与 6 档分辨率 Windows `.ico`）
-          - **`INSTALL_CHROME.txt`**：简明安装与图标替换说明
+          - **`INSTALL_CHROME.txt`**：桌面端与手机端简明安装说明
 
-          > **快速安装**：解压到固定目录 → 打开 `chrome://extensions/` → 开启右上角**开发者模式** → 点击**加载未打包的扩展程序**，依次加载 `chrome-theme-rainbow-catgirl` 与 `chrome-newtab-rainbow-catgirl` 两个文件夹。
+          > **快速安装**：桌面端解压到固定目录 → 打开 `chrome://extensions/` → 开启右上角**开发者模式** → 点击**加载未打包的扩展程序**，依次加载 `chrome-theme-rainbow-catgirl` 与 `chrome-newtab-rainbow-catgirl`；手机端将 `mobile-theme/` 中对应比例的壁纸传入相册并在手机 Chrome 新标签页自定义背景即可。
 
           ---
 
@@ -72,17 +73,17 @@ jobs:
 
           if gh release view "${TAG}" >/dev/null 2>&1; then
             gh release upload "${TAG}" \
-              "${CHROME_ZIP}#Chrome 美化包 (主题 + 六元素小猫新标签页 + 图标)" \
+              "${CHROME_ZIP}#Chrome 美化包 (桌面主题 + 六元素小猫新标签页 + 手机壁纸 + 图标)" \
               "${STEAM_ZIP}#Steam 美化包 (自定义四件套 + 图标)" \
               --clobber
             gh release edit "${TAG}" \
-              --title "${TAG} — Chrome & Steam 彩虹猫猫美化包（含 Gemini 六元素小猫新标签页）" \
+              --title "${TAG} — Chrome & Steam 彩虹猫猫美化包（含桌面与手机端）" \
               --notes-file dist/RELEASE_NOTES.md
           else
             gh release create "${TAG}" \
               --target "${GITHUB_SHA}" \
-              --title "${TAG} — Chrome & Steam 彩虹猫猫美化包（含 Gemini 六元素小猫新标签页）" \
+              --title "${TAG} — Chrome & Steam 彩虹猫猫美化包（含桌面与手机端）" \
               --notes-file dist/RELEASE_NOTES.md \
-              "${CHROME_ZIP}#Chrome 美化包 (主题 + 六元素小猫新标签页 + 图标)" \
+              "${CHROME_ZIP}#Chrome 美化包 (桌面主题 + 六元素小猫新标签页 + 手机壁纸 + 图标)" \
               "${STEAM_ZIP}#Steam 美化包 (自定义四件套 + 图标)"
           fi
