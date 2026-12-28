@@ -57,8 +57,8 @@
 │   │   └── rainbow-catgirl-daylight-dark.json
 │   └── assets/
 │       ├── logo.jpg
-│       ├── home-wallpaper.jpg
-│       ├── home-wallpaper-dark.jpg
+│       ├── home-wallpaper.png
+│       ├── home-wallpaper-dark.png
 │       ├── chat-wallpaper.png
 │       ├── chat-wallpaper-dark.png
 │       ├── cat-parade-overlay.svg
@@ -219,12 +219,12 @@
 
 ## 5. Antigravity 界面主题插件（`Rainbow Catgirl Daylight`）
 
-为 **Google Antigravity** 打造的浅色 + 深色双模式 UI 主题插件（`v1.2.0`），包含界面与代码语法高亮配色、专属 Home / Chat 双模式壁纸，以及纯 CSS 动画驱动的 Q 版猫咪游行叠层：
+为 **Google Antigravity** 打造的浅色 + 深色双模式 UI 主题插件（`v1.2.1`），包含界面与代码语法高亮配色、专属 **8K（`7680×4320`）** 无损 PNG Home / Chat 双模式壁纸，以及纯 CSS 动画驱动的 Q 版猫咪游行叠层：
 
-| 模式 | Home 主页壁纸 | Chat 对话壁纸 |
+| 模式 | Home 主页壁纸 (`8K`) | Chat 对话壁纸 (`8K`) |
 | :---: | :---: | :---: |
-| **浅色（Light）**（奶白水彩 `#FDFCFF`） | <img src="antigravity-theme-rainbow-catgirl-daylight/assets/home-wallpaper.jpg" width="360" alt="Antigravity 浅色主页壁纸" /> | <img src="antigravity-theme-rainbow-catgirl-daylight/assets/chat-wallpaper.png" width="360" alt="Antigravity 浅色对话壁纸" /> |
-| **深色（Dark）**（Monokai 炭黑 `#272822`） | <img src="antigravity-theme-rainbow-catgirl-daylight/assets/home-wallpaper-dark.jpg" width="360" alt="Antigravity 深色主页壁纸" /> | <img src="antigravity-theme-rainbow-catgirl-daylight/assets/chat-wallpaper-dark.png" width="360" alt="Antigravity 深色对话壁纸" /> |
+| **浅色（Light）**（奶白水彩 `#FDFCFF`） | <img src="antigravity-theme-rainbow-catgirl-daylight/assets/home-wallpaper.png" width="360" alt="Antigravity 浅色主页壁纸" /> | <img src="antigravity-theme-rainbow-catgirl-daylight/assets/chat-wallpaper.png" width="360" alt="Antigravity 浅色对话壁纸" /> |
+| **深色（Dark）**（Monokai 炭黑 `#272822`） | <img src="antigravity-theme-rainbow-catgirl-daylight/assets/home-wallpaper-dark.png" width="360" alt="Antigravity 深色主页壁纸" /> | <img src="antigravity-theme-rainbow-catgirl-daylight/assets/chat-wallpaper-dark.png" width="360" alt="Antigravity 深色对话壁纸" /> |
 
 ### 核心配色
 

@@ -7,9 +7,9 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: "Release tag (e.g. v1.2.0)"
+        description: "Release tag (e.g. v1.2.1)"
         required: true
-        default: "v1.2.0"
+        default: "v1.2.1"
 
 permissions:
   contents: write
@@ -73,7 +73,7 @@ jobs:
           ---
 
           ### 3. Antigravity 主题包 (`Antigravity-Rainbow-Catgirl-Theme-__TAG__.zip`)
-          - **`rainbow-catgirl-daylight/`**：Google Antigravity 界面主题插件（**Rainbow Catgirl Daylight**，配对浅色奶白水彩 + 深色 Monokai 炭黑 `#272822` 薰衣草紫与六元素语法高亮配色，含 Home / Chat 双模式壁纸与动态 Q 版猫咪游行 SVG 叠层）
+          - **`rainbow-catgirl-daylight/`**：Google Antigravity 界面主题插件（**Rainbow Catgirl Daylight**，配对浅色奶白水彩 + 深色 Monokai 炭黑 `#272822` 薰衣草紫与六元素语法高亮配色，含 **8K (`7680×4320`)** 无损 PNG Home / Chat 双模式壁纸与动态 Q 版猫咪游行 SVG 叠层）
           - **`INSTALL_ANTIGRAVITY.txt`**：全局插件目录安装与预设应用说明
 
           > **快速安装**：将解压出的 `rainbow-catgirl-daylight/` 目录放入 `~/.gemini/config/plugins/`（Windows 为 `%USERPROFILE%\.gemini\config\plugins\`），在 Antigravity 插件管理中启用后，于 **Settings → Appearance → Preset** 选择 **Rainbow Catgirl Daylight** 即可。

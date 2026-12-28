@@ -44,7 +44,7 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/home-wallpaper.jpg",
+      "src": "assets/home-wallpaper.png",
       "rendering": "auto",
       "opacity": 1
     },

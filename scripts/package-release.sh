@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-VERSION="${1:-v1.2.0}"
+VERSION="${1:-v1.2.1}"
 OUT_DIR="${2:-dist}"
 REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 WORK_DIR="$(mktemp -d)"
@@ -87,7 +87,7 @@ Antigravity Rainbow Catgirl Daylight 主题插件 (${VERSION}) 安装说明
   - plugin.json                             插件清单（Rainbow Catgirl Daylight）
   - themes/rainbow-catgirl-daylight.json    浅色模式（奶白水彩猫咪游行）
   - themes/rainbow-catgirl-daylight-dark.json 深色模式（Monokai 炭黑 #272822 + 薰衣草紫）
-  - assets/                                 Home / Chat 双模式壁纸与动态猫咪游行 SVG 叠层
+  - assets/                                 8K (7680x4320) Home / Chat 双模式无损壁纸与动态猫咪游行 SVG 叠层
 
 安装步骤：
 1. 将本压缩包中的 rainbow-catgirl-daylight/ 文件夹复制到 Antigravity 全局插件目录：

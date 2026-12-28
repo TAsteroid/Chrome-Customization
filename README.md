@@ -57,8 +57,8 @@ A minimalist **Gemini Rainbow Catgirl** customization pack for Google Chrome, St
 │   │   └── rainbow-catgirl-daylight-dark.json
 │   └── assets/
 │       ├── logo.jpg
-│       ├── home-wallpaper.jpg
-│       ├── home-wallpaper-dark.jpg
+│       ├── home-wallpaper.png
+│       ├── home-wallpaper-dark.png
 │       ├── chat-wallpaper.png
 │       ├── chat-wallpaper-dark.png
 │       ├── cat-parade-overlay.svg
@@ -219,12 +219,12 @@ Both icon sets include a `512×512` transparent PNG (for Steam and general short
 
 ## 5. Antigravity UI Theme Plugin (`Rainbow Catgirl Daylight`)
 
-A paired **Light + Dark** UI theme plugin for **Google Antigravity** (`v1.2.0`), combining custom UI & syntax palettes, bespoke Home & Chat wallpapers, and animated CSS chibi cat-parade column overlays:
+A paired **Light + Dark** UI theme plugin for **Google Antigravity** (`v1.2.1`), combining custom UI & syntax palettes, bespoke **8K (`7680×4320`)** lossless PNG Home & Chat wallpapers, and animated CSS chibi cat-parade column overlays:
 
-| Mode | Home Wallpaper | Chat Wallpaper |
+| Mode | Home Wallpaper (`8K`) | Chat Wallpaper (`8K`) |
 | :---: | :---: | :---: |
-| **Light** (`#FDFCFF` milk-white watercolor) | <img src="antigravity-theme-rainbow-catgirl-daylight/assets/home-wallpaper.jpg" width="360" alt="Antigravity Light Home Wallpaper" /> | <img src="antigravity-theme-rainbow-catgirl-daylight/assets/chat-wallpaper.png" width="360" alt="Antigravity Light Chat Wallpaper" /> |
-| **Dark** (`#272822` Monokai charcoal) | <img src="antigravity-theme-rainbow-catgirl-daylight/assets/home-wallpaper-dark.jpg" width="360" alt="Antigravity Dark Home Wallpaper" /> | <img src="antigravity-theme-rainbow-catgirl-daylight/assets/chat-wallpaper-dark.png" width="360" alt="Antigravity Dark Chat Wallpaper" /> |
+| **Light** (`#FDFCFF` milk-white watercolor) | <img src="antigravity-theme-rainbow-catgirl-daylight/assets/home-wallpaper.png" width="360" alt="Antigravity Light Home Wallpaper" /> | <img src="antigravity-theme-rainbow-catgirl-daylight/assets/chat-wallpaper.png" width="360" alt="Antigravity Light Chat Wallpaper" /> |
+| **Dark** (`#272822` Monokai charcoal) | <img src="antigravity-theme-rainbow-catgirl-daylight/assets/home-wallpaper-dark.png" width="360" alt="Antigravity Dark Home Wallpaper" /> | <img src="antigravity-theme-rainbow-catgirl-daylight/assets/chat-wallpaper-dark.png" width="360" alt="Antigravity Dark Chat Wallpaper" /> |
 
 ### Core Palette
 
