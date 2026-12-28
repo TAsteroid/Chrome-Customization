@@ -1,0 +1,62 @@
+{
+  "id": "rainbow-catgirl-daylight",
+  "label": "Rainbow Catgirl Daylight",
+  "mode": "light",
+  "seeds": {
+    "background": "#FDFCFF",
+    "foreground": "#2A2550",
+    "primary": "#6554C0",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#5D45B8",
+    "sidebar": "#EFEAF9",
+    "card": "#F5F1FC",
+    "homeGlow": "#B9A7F540",
+    "border": "#7B69C826",
+    "cardBorder": "#7B69C838",
+    "link": "#624EC2",
+    "success": "#1F856B",
+    "warning": "#B56B12",
+    "error": "#C93B72",
+    "sidebarStrong": "#E6DFF5",
+    "cardStrong": "#ECE6F8",
+    "borderStrong": "#7B69C84D",
+    "cardBorderStrong": "#7B69C866"
+  },
+  "syntax": {
+    "comment": "#726B94",
+    "punctuation": "#66608A",
+    "property": "#2374AB",
+    "deleted": "#C93B72",
+    "inserted": "#1F856B",
+    "tag": "#C93B72",
+    "constant": "#B56B12",
+    "number": "#B56B12",
+    "string": "#1F856B",
+    "attrName": "#6B50C6",
+    "builtin": "#2374AB",
+    "operator": "#8648BE",
+    "variable": "#2A2550",
+    "attrValue": "#1F856B",
+    "keyword": "#9D3EC4",
+    "function": "#4558C4",
+    "className": "#B56B12",
+    "regex": "#C4457A"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-wallpaper.jpg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-wallpaper.png",
+      "rendering": "auto",
+      "opacity": 0.96
+    },
+    "chatColumn": {
+      "src": "assets/cat-parade-overlay.svg",
+      "rendering": "auto",
+      "opacity": 0.95
+    }
+  }
+}

@@ -2,16 +2,17 @@
 
 **English** | [简体中文](README.zh-CN.md)
 
-A minimalist **Gemini Rainbow Catgirl** customization pack for Google Chrome and Steam, featuring:
+A minimalist **Gemini Rainbow Catgirl** customization pack for Google Chrome, Steam, and Antigravity, featuring:
 
 - **Minimalist Dark Chrome Theme** (eye-friendly midnight navy palette + seamless bottom-right catgirl wallpaper)
 - **Companion New Tab Extension** (upgrades the default `Google` wordmark into a **Gemini 6-Element Kittens Playground** artistic logo, complete with Google search and customizable shortcuts)
 - **Mobile Chrome New Tab Wallpapers** (vertical `9:20` & `9:16` editions in both **6-Kittens Family** and **Minimalist Solo** styles, calibrated to `#0F1525`)
 - **Steam Library Custom Artwork Set (4-Piece)** (vertical cover, ultrawide hero background, transparent logo, wide capsule) plus a fullscreen launch guide
 - **Two App Icon Sets** (Chibi Catgirl & Fluffy Kitten, each in `512×512` transparent PNG and multi-resolution Windows `.ico`)
+- **Antigravity UI Theme Plugin (`Rainbow Catgirl Daylight`)** (paired Light milk-white watercolor & Dark Monokai charcoal `#272822` themes with bespoke Home/Chat wallpapers and animated chibi cat-parade SVG overlays)
 
 > [!TIP]
-> Want ready-to-use downloads? Grab the pre-packaged **Chrome Pack** and **Steam Pack** directly from the [Latest Release](https://github.com/TAsteroid/Chrome-Customization/releases/latest).
+> Want ready-to-use downloads? Grab the pre-packaged **Chrome Pack**, **Steam Pack**, and **Antigravity Theme Pack** directly from the [Latest Release](https://github.com/TAsteroid/Chrome-Customization/releases/latest).
 
 ---
 
@@ -49,9 +50,22 @@ A minimalist **Gemini Rainbow Catgirl** customization pack for Google Chrome and
 │   ├── 2_hero_3840x1240.png
 │   ├── 3_logo.png
 │   └── 4_wide_cover_920x430.png
+├── antigravity-theme-rainbow-catgirl-daylight/  # Antigravity UI theme plugin (Light + Dark paired)
+│   ├── plugin.json
+│   ├── themes/
+│   │   ├── rainbow-catgirl-daylight.json
+│   │   └── rainbow-catgirl-daylight-dark.json
+│   └── assets/
+│       ├── logo.jpg
+│       ├── home-wallpaper.jpg
+│       ├── home-wallpaper-dark.jpg
+│       ├── chat-wallpaper.png
+│       ├── chat-wallpaper-dark.png
+│       ├── cat-parade-overlay.svg
+│       └── cat-parade-overlay-dark.svg
 ├── previews/                       # Mockups & icon previews
 └── scripts/
-    └── package-release.sh          # Builds separate Chrome & Steam release zips
+    └── package-release.sh          # Builds separate Chrome, Steam & Antigravity release zips
 ```
 
 ---
@@ -203,6 +217,35 @@ Both icon sets include a `512×512` transparent PNG (for Steam and general short
 
 ---
 
+## 5. Antigravity UI Theme Plugin (`Rainbow Catgirl Daylight`)
+
+A paired **Light + Dark** UI theme plugin for **Google Antigravity** (`v1.2.0`), combining custom UI & syntax palettes, bespoke Home & Chat wallpapers, and animated CSS chibi cat-parade column overlays:
+
+| Mode | Home Wallpaper | Chat Wallpaper |
+| :---: | :---: | :---: |
+| **Light** (`#FDFCFF` milk-white watercolor) | <img src="antigravity-theme-rainbow-catgirl-daylight/assets/home-wallpaper.jpg" width="360" alt="Antigravity Light Home Wallpaper" /> | <img src="antigravity-theme-rainbow-catgirl-daylight/assets/chat-wallpaper.png" width="360" alt="Antigravity Light Chat Wallpaper" /> |
+| **Dark** (`#272822` Monokai charcoal) | <img src="antigravity-theme-rainbow-catgirl-daylight/assets/home-wallpaper-dark.jpg" width="360" alt="Antigravity Dark Home Wallpaper" /> | <img src="antigravity-theme-rainbow-catgirl-daylight/assets/chat-wallpaper-dark.png" width="360" alt="Antigravity Dark Chat Wallpaper" /> |
+
+### Core Palette
+
+| Token | Light Mode | Dark Mode |
+| :--- | :--- | :--- |
+| `background` | `#FDFCFF` | `#272822` |
+| `foreground` | `#2A2550` | `#F8F8F2` |
+| `primary` | `#6554C0` | `#BAB4F2` |
+| `sidebar` | `#EFEAF9` | `#1E1F1C` |
+| `card` | `#F5F1FC` | `#2F3029` |
+| `link` | `#624EC2` | `#BAAEF8` |
+
+### Installation
+1. Download and extract `Antigravity-Rainbow-Catgirl-Theme-*.zip` from [Releases](https://github.com/TAsteroid/Chrome-Customization/releases/latest) (or copy [`antigravity-theme-rainbow-catgirl-daylight/`](antigravity-theme-rainbow-catgirl-daylight/plugin.json) as `rainbow-catgirl-daylight/`).
+2. Place the `rainbow-catgirl-daylight/` plugin folder under your global Antigravity plugins directory:
+   - **Windows**: `%USERPROFILE%\.gemini\config\plugins\rainbow-catgirl-daylight\`
+   - **macOS / Linux**: `~/.gemini/config/plugins/rainbow-catgirl-daylight/`
+3. Open Antigravity, enable **Rainbow Catgirl Daylight** in the Plugins manager, and select **Rainbow Catgirl Daylight** under **Settings → Appearance → Preset** (Light and Dark modes share the same preset label and switch automatically with your appearance mode).
+
+---
+
 ## Disclaimer
 
-This repository is an unofficial fan-made desktop and Steam customization pack and is not affiliated with Google Chrome or Valve / Steam.
+This repository is an unofficial fan-made desktop, Steam, and Antigravity customization pack and is not affiliated with Google (Chrome / Antigravity) or Valve / Steam.

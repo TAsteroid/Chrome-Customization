@@ -1,13 +1,13 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-VERSION="${1:-v1.0.0}"
+VERSION="${1:-v1.2.0}"
 OUT_DIR="${2:-dist}"
 REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 WORK_DIR="$(mktemp -d)"
 trap 'rm -rf "$WORK_DIR"' EXIT
 
-mkdir -p "$WORK_DIR/chrome-pack" "$WORK_DIR/steam-pack" "$REPO_ROOT/$OUT_DIR"
+mkdir -p "$WORK_DIR/chrome-pack" "$WORK_DIR/steam-pack" "$WORK_DIR/antigravity-pack" "$REPO_ROOT/$OUT_DIR"
 
 # --- 1. Chrome Customization Pack ---
 cp -r "$REPO_ROOT/chrome-theme-rainbow-catgirl" "$WORK_DIR/chrome-pack/"
@@ -75,12 +75,37 @@ Steam 全屏启动 Chrome 参数建议（属性 -> 常规 -> 启动选项）：
   --start-fullscreen --user-data-dir="C:\ChromeSteamProfile"
 EOF
 
+# --- 3. Antigravity UI Theme Pack ---
+cp -r "$REPO_ROOT/antigravity-theme-rainbow-catgirl-daylight" "$WORK_DIR/antigravity-pack/rainbow-catgirl-daylight"
+
+cat > "$WORK_DIR/antigravity-pack/INSTALL_ANTIGRAVITY.txt" <<EOF
+Antigravity Rainbow Catgirl Daylight 主题插件 (${VERSION}) 安装说明
+==================================================================
+
+包含内容：
+- rainbow-catgirl-daylight/
+  - plugin.json                             插件清单（Rainbow Catgirl Daylight）
+  - themes/rainbow-catgirl-daylight.json    浅色模式（奶白水彩猫咪游行）
+  - themes/rainbow-catgirl-daylight-dark.json 深色模式（Monokai 炭黑 #272822 + 薰衣草紫）
+  - assets/                                 Home / Chat 双模式壁纸与动态猫咪游行 SVG 叠层
+
+安装步骤：
+1. 将本压缩包中的 rainbow-catgirl-daylight/ 文件夹复制到 Antigravity 全局插件目录：
+   - Windows:       %USERPROFILE%\.gemini\config\plugins\rainbow-catgirl-daylight
+   - macOS / Linux: ~/.gemini/config/plugins/rainbow-catgirl-daylight
+2. 打开 Antigravity，在插件管理中启用 Rainbow Catgirl Daylight。
+3. 进入 Settings -> Appearance -> Preset，选择 Rainbow Catgirl Daylight 应用即可
+   （浅色与深色模式共用同一预设名，切换深浅外观时自动匹配对应主题与壁纸）。
+EOF
+
 CHROME_ZIP="$REPO_ROOT/$OUT_DIR/Chrome-Rainbow-Catgirl-Pack-${VERSION}.zip"
 STEAM_ZIP="$REPO_ROOT/$OUT_DIR/Steam-Rainbow-Catgirl-Pack-${VERSION}.zip"
-rm -f "$CHROME_ZIP" "$STEAM_ZIP"
+ANTIGRAVITY_ZIP="$REPO_ROOT/$OUT_DIR/Antigravity-Rainbow-Catgirl-Theme-${VERSION}.zip"
+rm -f "$CHROME_ZIP" "$STEAM_ZIP" "$ANTIGRAVITY_ZIP"
 
 (cd "$WORK_DIR/chrome-pack" && zip -rq "$CHROME_ZIP" .)
 (cd "$WORK_DIR/steam-pack" && zip -rq "$STEAM_ZIP" .)
+(cd "$WORK_DIR/antigravity-pack" && zip -rq "$ANTIGRAVITY_ZIP" .)
 
 echo "Built release packages:"
-ls -lh "$CHROME_ZIP" "$STEAM_ZIP"
+ls -lh "$CHROME_ZIP" "$STEAM_ZIP" "$ANTIGRAVITY_ZIP"

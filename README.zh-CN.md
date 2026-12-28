@@ -2,16 +2,17 @@
 
 [English](README.md) | **简体中文**
 
-一套以 **Gemini 彩虹猫猫** 为主题的 Google Chrome 简约美化资源包，包含：
+一套以 **Gemini 彩虹猫猫** 为主题的 Google Chrome / Steam / Antigravity 简约美化资源包，包含：
 
 - **Google Chrome 简约暗夜主题**（护眼低疲劳藏青配色 + 右下角留白壁纸）
 - **配套新标签页扩展**（将单调的默认 `Google` 标志升级为 **Gemini 六元素小猫游乐场艺术徽标**，支持搜索与自定义快捷方式）
 - **手机端 Chrome 竖屏新标签页背景**（提供 **六元素小猫全家福版** & **极简纯猫娘版**，均含 `9:20` 全面屏与 `9:16` 竖屏，顶部对齐 `#0F1525`）
 - **Steam 库自定义图四件套**（竖版封面、超宽背景、透明底徽标、宽幅封面）及全屏启动配置指南
 - **两套应用图标**（Chibi 二头身人形猫娘版 & 小猫咪版，提供 `512×512` 透明 PNG 与 Windows 多分辨率 `.ico`）
+- **Antigravity 界面主题插件（`Rainbow Catgirl Daylight`）**（浅色奶白水彩猫咪游行 + 深色 Monokai 炭黑 `#272822` 薰衣草紫双模式配色，含专属 Home / Chat 壁纸与动态 Q 版猫咪游行 SVG 叠层）
 
 > [!TIP]
-> 想直接下载成品压缩包？前往 [Latest Release](https://github.com/TAsteroid/Chrome-Customization/releases/latest) 即可按需下载 **Chrome 美化包** 与 **Steam 美化包**。
+> 想直接下载成品压缩包？前往 [Latest Release](https://github.com/TAsteroid/Chrome-Customization/releases/latest) 即可按需下载 **Chrome 美化包**、**Steam 美化包** 与 **Antigravity 主题包**。
 
 ---
 
@@ -49,9 +50,22 @@
 │   ├── 2_hero_3840x1240.png
 │   ├── 3_logo.png
 │   └── 4_wide_cover_920x430.png
+├── antigravity-theme-rainbow-catgirl-daylight/  # Antigravity 界面主题插件（浅色+深色双模式）
+│   ├── plugin.json
+│   ├── themes/
+│   │   ├── rainbow-catgirl-daylight.json
+│   │   └── rainbow-catgirl-daylight-dark.json
+│   └── assets/
+│       ├── logo.jpg
+│       ├── home-wallpaper.jpg
+│       ├── home-wallpaper-dark.jpg
+│       ├── chat-wallpaper.png
+│       ├── chat-wallpaper-dark.png
+│       ├── cat-parade-overlay.svg
+│       └── cat-parade-overlay-dark.svg
 ├── previews/                       # 效果预览图
 └── scripts/
-    └── package-release.sh          # 一键构建 Chrome / Steam 发布压缩包
+    └── package-release.sh          # 一键构建 Chrome / Steam / Antigravity 发布压缩包
 ```
 
 ---
@@ -203,6 +217,35 @@
 
 ---
 
+## 5. Antigravity 界面主题插件（`Rainbow Catgirl Daylight`）
+
+为 **Google Antigravity** 打造的浅色 + 深色双模式 UI 主题插件（`v1.2.0`），包含界面与代码语法高亮配色、专属 Home / Chat 双模式壁纸，以及纯 CSS 动画驱动的 Q 版猫咪游行叠层：
+
+| 模式 | Home 主页壁纸 | Chat 对话壁纸 |
+| :---: | :---: | :---: |
+| **浅色（Light）**（奶白水彩 `#FDFCFF`） | <img src="antigravity-theme-rainbow-catgirl-daylight/assets/home-wallpaper.jpg" width="360" alt="Antigravity 浅色主页壁纸" /> | <img src="antigravity-theme-rainbow-catgirl-daylight/assets/chat-wallpaper.png" width="360" alt="Antigravity 浅色对话壁纸" /> |
+| **深色（Dark）**（Monokai 炭黑 `#272822`） | <img src="antigravity-theme-rainbow-catgirl-daylight/assets/home-wallpaper-dark.jpg" width="360" alt="Antigravity 深色主页壁纸" /> | <img src="antigravity-theme-rainbow-catgirl-daylight/assets/chat-wallpaper-dark.png" width="360" alt="Antigravity 深色对话壁纸" /> |
+
+### 核心配色
+
+| 颜色键 | 浅色模式 | 深色模式 |
+| :--- | :--- | :--- |
+| `background`（主背景） | `#FDFCFF` | `#272822` |
+| `foreground`（正文文字） | `#2A2550` | `#F8F8F2` |
+| `primary`（强调色） | `#6554C0` | `#BAB4F2` |
+| `sidebar`（侧边栏） | `#EFEAF9` | `#1E1F1C` |
+| `card`（卡片与输入区） | `#F5F1FC` | `#2F3029` |
+| `link`（链接色） | `#624EC2` | `#BAAEF8` |
+
+### 安装方法
+1. 从 [Releases](https://github.com/TAsteroid/Chrome-Customization/releases/latest) 下载并解压 `Antigravity-Rainbow-Catgirl-Theme-*.zip`（或直接复制仓库中的 [`antigravity-theme-rainbow-catgirl-daylight/`](antigravity-theme-rainbow-catgirl-daylight/plugin.json) 并命名为 `rainbow-catgirl-daylight/`）。
+2. 将 `rainbow-catgirl-daylight/` 文件夹放入 Antigravity 全局插件目录：
+   - **Windows**：`%USERPROFILE%\.gemini\config\plugins\rainbow-catgirl-daylight\`
+   - **macOS / Linux**：`~/.gemini/config/plugins/rainbow-catgirl-daylight/`
+3. 在 Antigravity 的插件管理中启用 **Rainbow Catgirl Daylight**，随后在 **Settings → Appearance → Preset** 中选择 **Rainbow Catgirl Daylight** 应用即可（浅色与深色模式共用同一预设名，切换系统/应用深浅模式会自动匹配对应配色与壁纸）。
+
+---
+
 ## 声明
 
-本项目为个人桌面与 Steam 美化二创分享，与 Google Chrome 及 Valve / Steam 无官方关联。
+本项目为个人桌面、Steam 与 Antigravity 美化二创分享，与 Google（Chrome / Antigravity）及 Valve / Steam 无官方关联。
